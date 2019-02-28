@@ -68,3 +68,10 @@ row3    a      b
 文章
 
 :ref:`label` を参照
+
+
+
+.. code-block:: ruby
+
+   asdf = "hogehoge"
+   puts "piyopiyo!! #{asdf}"
