@@ -1,3 +1,17 @@
+NOTE: 脚注段落は補足情報を示すものです。
+段落冒頭のラベルによって脚注の種類を使い分けることができます。
+
+NOTE以外にも下記のような脚注があります。
+
+TIP: チップスを記述します。
+
+IMPORTANT: 重要事項を記述します。
+
+WARNING: 警告を記述します。
+
+CAUTION: 注意を記述します。
+
+
 = GitHub Flavored Asciidoc (GFA)
 ifdef::env-github[]
 :imagesdir:
